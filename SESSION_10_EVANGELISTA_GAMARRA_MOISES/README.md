@@ -1,4 +1,4 @@
-# Session 09 — Research Ethics Protocol
+# Session 10 — Research Ethics Protocol
 
 **Researcher:** Moisés Evangelista Gamarra  
 **Instructor:** Dr. Loveleen Gaur  
