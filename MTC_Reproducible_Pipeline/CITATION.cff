@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below and the DOI of the archived release when available."
+title: "Reproducible MTC Traffic-Flow Pipeline"
+authors:
+  - family-names: "Evangelista Gamarra"
+    given-names: "Moisés"
+version: "1.0.0"
+date-released: "2026-12-13"
+type: software
+license: MIT
+repository-code: "REPLACE_WITH_GITHUB_REPOSITORY_URL"
+# doi: "REPLACE_WITH_ZENODO_DOI_AFTER_ARCHIVING"
